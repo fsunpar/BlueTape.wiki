@@ -12,10 +12,15 @@ Untuk masuk ke aplikasi, bukalah https://bluetape.azurewebsites.net dan klik pad
 
 Setelah login, Anda akan menemui beberapa menu, tergantung apakah Anda adalah mahasiswa, staf TU, dll.
 
+## Untuk Dosen
+
+### Perubahan Kuliah
+
+Anda dapat menggunakan menu ini untuk mengirimkan permohonan perubahan kuliah. Isilah kode & nama mata kuliah, kelas, jenis perubahan (diganti / tambahan / ruang), dari (hari/jam dan ruang), ke (hari/jam dan tempat), serta keterangan. Jika ada kolom yang belum dapat diisi (misal, dipindah ke ruang mana belum diketahui), kosongkan saja.
 
 ## Untuk Mahasiswa
 
-### Permohonan Cetak Transkrip
+### Cetak Transkrip
 
 Anda dapat menggunakan menu ini untuk mengirimkan permohonan cetak transkrip. Isilah kolom keperluan (untuk apa Anda memohon transkrip ini), pastikan informasi NPM dan Nama sudah benar, dan klik "Kirim Permohonan".
 
