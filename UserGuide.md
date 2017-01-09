@@ -33,6 +33,10 @@ Jika ada kesulitan, silahkan menghubungi staf TU.
 
 ## Untuk Staf TU
 
+### Manajemen Perubahan Kuliah
+
+Daftar permohonan perubahan kuliah disajikan dalam bentuk tabel. Hanya informasi penting saja yang ditampilkan, sedangkan untuk melihat selebihnya menggunakan tombol :eye: (detail). Jika permohonan sudah dipahami dan disetujui, tekan tombol :printer: (print), dan cetaklah sebanyak yang dibutuhkan, serta edarkan ke staf/pekarya terkait. Jika sudah, tekan tombol :+1: (setuju) untuk update status setuju. Jika ditolak, tekan :-1: (tanpa melakukan print). Baik setuju maupun ditolak, isilah alasan jika diperlukan. Tombol :wastebasket: (hapus) usahakan tidak digunakan.
+
 ### Manajemen Cetak Transkrip
 
-Daftar permintaan transkrip disajikan dalam bentuk tabel. Hanya informasi penting saja yang ditampilkan, sedangkan untuk melihat selebihnya menggunakan tombol "DETAIL". Ada dua pilihan jawaban yaitu "TOLAK" dan "CETAK". Masing-masing memerlukan keterangan tambahan (kenapa ditolak atau komentar cetak). Jika memungkinkan, BlueTape akan menampilkan link ke halaman DPS mahasiswa yang bersangkutan di dialog CETAK.
+Daftar permintaan transkrip disajikan dalam bentuk tabel. Hanya informasi penting saja yang ditampilkan, sedangkan untuk melihat selebihnya menggunakan tombol :eye: (detail). Ada dua pilihan jawaban yaitu :-1: (tolak) dan :printer: (cetak). Masing-masing memerlukan keterangan tambahan (kenapa ditolak atau komentar cetak). Jika memungkinkan, BlueTape akan menampilkan link ke halaman DPS mahasiswa yang bersangkutan di dialog cetak.
