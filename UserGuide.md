@@ -16,7 +16,20 @@ Setelah login, Anda akan menemui beberapa menu, tergantung apakah Anda adalah ma
 
 ### Perubahan Kuliah
 
-Anda dapat menggunakan menu ini untuk mengirimkan permohonan perubahan kuliah. Isilah kode & nama mata kuliah, kelas, jenis perubahan (diganti / tambahan / ruang), dari (hari/jam dan ruang), ke (hari/jam dan tempat), serta keterangan. Jika ada kolom yang belum dapat diisi (misal, dipindah ke ruang mana belum diketahui), kosongkan saja.
+Ada kalanya Anda sebagai dosen harus mengubah jadwal kuliah secara insidentil. Anda dapat menggunakan modul ini untuk mengirimkan permintaan tersebut kepada Tata Usaha. Isilah kolom-kolom berikut seakurat mungkin:
+
+* Kode MK (Mata Kuliah)
+* Nama Mata Kuliah
+* Kelas
+* Jenis perubahan (diganti / tambahan / ditiadakan),
+* Dari (hari/jam dan ruang), dan ke (hari/jam dan tempat)
+* Keterangan.
+
+Jika ada kolom yang belum dapat diisi (misal, dipindah ke ruang mana belum diketahui), silakan dikosongkan saja. 
+
+Anda juga dapat membuat lebih dari 1 kelas pengganti, dengan mengklik tombol "Tambah Pertemuan Ekstra".
+
+Setelah Anda klik "Kirim Permohonan", maka permohonan akan diki TODO
 
 ## Untuk Dosen Informatika
 
@@ -61,7 +74,17 @@ Anda hanya dapat mengirimkan permohonan:
 
 Jika ada kesulitan, silahkan menghubungi staf TU.
 
-## Untuk Staf TU
+## Untuk Mahasiswa Informatika
+
+### Lihat Jadwal Dosen
+
+Modul ini digunakan untuk melihat jadwal mingguan seluruh dosen Informatika yang telah mendaftarkan jadwalnya.
+
+Pilihlah dosen yang ingin Anda lihat jadwalnya pada seleksi tab di atas, dan jadwal dosen ybs akan ditampilkan pada tabel di bawahnya. Di bawah tabel tersebut, terdapat informasi kapan dosen tersebut terakhir mengupdate jadwalnya. Informasi ini dapat membantu menentukan, apakah jadwal yang terlihat merupakan jadwal semester lalu, atau sudah diupdate pada semester ini.
+
+Klik tombol "Ekspor ke XLS" untuk mendapatkan jadwal tersebut dalam format XLS, yang dapat Anda simpan atau cetak.
+
+## Untuk Staf Tata Usaha
 
 ### Manajemen Perubahan Kuliah
 
