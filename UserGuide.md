@@ -24,11 +24,29 @@ Anda dapat menggunakan menu ini untuk mengirimkan permohonan perubahan kuliah. I
 
 Anda dapat menggunakan menu ini untuk mengisikan jadwal mingguan Anda. Hasilnya dapat diekspor ke XLS, atau dapat dilihat oleh mahasiswa informatika melalui portal BlueTape.
 
+#### Tambah Jadwal
+
 Bagian paling atas adalah formulir untuk menambahkan entri jadwal, di mana Anda bisa mengisikan hari, jam mulai, durasi, label, dan jenisnya. Berikut adalah penjelasan jenis yang dapat dipilih:
 
 * Konsultasi: Waktu yang Anda siapkan untuk konsultasi mahasiswa. Pada tabel akan diberi latar belakang warna kuning.
 * Terjadwal: Kegiatan mingguan lain Anda yang telah terjadwal. Misalnya, rapat jurusan.
-* Kelas: Kelas kuliah maupun praktikum. TODO
+* Kelas: Kelas kuliah maupun praktikum.
+
+Klik pada tombol "Tambah" untuk menambahkan.
+
+#### Ubah/Hapus Jadwal
+
+Klik pada jadwal yang tertera pada tabel untuk mengubahnya. Pop-up window akan terbuka dengan pilihan-pilihan yang sama seperti saat menambah jadwal baru. Pada pop-up yang sama, Anda juga bisa klik tombol "Hapus" untuk menghapus jadwal tersebut
+
+#### Hapus Semua
+
+Klik tombol "Delete All" untuk secara cepat menghapus seluruh jadwal yang telah Anda buat. Biasanya ini digunakan pada awal semester, di mana jadwal Anda benar-benar baru.
+
+#### Ekspor ke XLS
+
+Klik tombol "Ekspor ke XLS" untuk membuatkan file XLS untuk jadwal Anda.
+
+⚠️ Saat ini sepertinya terdapat [bug](https://github.com/ftisunpar/BlueTape/issues/41) yang menyebabkan file Excel hasil ekspor _corrupted_. Silakan gunakan fitur "Ekspor XLS" pada modul "Lihat Jadwal Dosen".
 
 ## Untuk Mahasiswa
 
