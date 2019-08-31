@@ -29,7 +29,9 @@ Jika ada kolom yang belum dapat diisi (misal, dipindah ke ruang mana belum diket
 
 Anda juga dapat membuat lebih dari 1 kelas pengganti, dengan mengklik tombol "Tambah Pertemuan Ekstra".
 
-Setelah Anda klik "Kirim Permohonan", maka permohonan akan diki TODO
+Setelah Anda klik "Kirim Permohonan", maka permohonan akan dikirimkan kepada Tata Usaha untuk diperiksa, disetujui, dan dicetak sebagai pengumuman. Jika Tata Usaha telah selesai mengkonfirmasi (atau menolak), maka Anda akan mendapatkan e-mail notifikasi.
+
+Untuk saat ini, Anda tidak bisa mengubah atau membatalkan permohonan. Silakan menghubungi Tata Usaha secara langsung untuk memintanya menolak permohonan yang lama, dan Anda dapat membuat permohonan baru.
 
 ## Untuk Dosen Informatika
 
@@ -88,8 +90,25 @@ Klik tombol "Ekspor ke XLS" untuk mendapatkan jadwal tersebut dalam format XLS, 
 
 ### Manajemen Perubahan Kuliah
 
-Daftar permohonan perubahan kuliah disajikan dalam bentuk tabel. Hanya informasi penting saja yang ditampilkan, sedangkan untuk melihat selebihnya menggunakan tombol :eye: (detail). Jika permohonan sudah dipahami dan disetujui, tekan tombol :printer: (print), dan cetaklah sebanyak yang dibutuhkan, serta edarkan ke staf/pekarya terkait. Jika sudah, tekan tombol :+1: (setuju) untuk update status setuju. Jika ditolak, tekan :-1: (tanpa melakukan print). Baik setuju maupun ditolak, isilah alasan jika diperlukan. Tombol :wastebasket: (hapus) usahakan tidak digunakan.
+Modul ini berguna untuk melakukan manajemen permintaan perubahan kuliah. Saat Anda memasuki modul ini, tabel akan menampilkan daftar permohonan, terurut tanggal.
+
+Ada beberapa tombol yang tersedia untuk setiap permohonan:
+
+* :eye: untuk melihat detail permohonan, berguna untuk memahami permohonan lebih lanjut dan menentukan apakah permohonan disetujui atau tidak.
+* :printer: untuk membuka pop-up untuk mencetak print-out pengumuman. Cetaklah sebanyak yang dibutuhkan, serta edarkan ke staf/pekarya terkait.
+* :+1: untuk mengkonfirmasi bahwa pengumuman sudah dicetak dan disebarkan.
+* :-1: untuk menyatakan bahwa permohonan ini ditolak. Jangan lupa mengisikan alasan jika permohonan ini ditolak, sehingga tidak membingungkan pemohon.
+* :wastebasket: untuk menghapus permohonan **secara permanen**. Usahakan untuk tidak pernah menggunakan tombol ini kecuali terpaksa.
 
 ### Manajemen Cetak Transkrip
 
 Daftar permintaan transkrip disajikan dalam bentuk tabel. Hanya informasi penting saja yang ditampilkan, sedangkan untuk melihat selebihnya menggunakan tombol :eye: (detail). Ada dua pilihan jawaban yaitu :-1: (tolak) dan :printer: (cetak). Masing-masing memerlukan keterangan tambahan (kenapa ditolak atau komentar cetak). Jika memungkinkan, BlueTape akan menampilkan link ke halaman DPS mahasiswa yang bersangkutan di dialog cetak.
+
+Modul ini berguna untuk melakukan manajemen permohonan pencetakan transkrip. Saat Anda memasuki modul ini, tabel akan menampilkan daftar permohonan, terurut tanggal. Anda juga bisa mencari permintaan berdasarkan NPM nya.
+
+Ada beberapa tombol yang tersedia untuk setiap permohonan:
+
+* :eye: untuk melihat detail permohonan, berguna untuk memahami permohonan lebih lanjut dan menentukan apakah permohonan disetujui atau tidak.
+* :-1: untuk menyatakan bahwa permohonan ini ditolak. Jangan lupa mengisikan alasan jika permohonan ini ditolak, sehingga tidak membingungkan pemohon.
+* :printer: untuk membuka pop-up untuk untuk mengkonfirmasi bahwa transkrip telah tercetak. Di pop-up ini juga akan tersedia link menuju halaman pencetakan transkrip pada SIAkad.
+* :wastebasket: untuk menghapus permohonan **secara permanen**. Usahakan untuk tidak pernah menggunakan tombol ini kecuali terpaksa.
