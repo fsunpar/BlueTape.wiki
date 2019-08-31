@@ -1,6 +1,6 @@
 # Petunjuk Penggunaan BlueTape
 
-BlueTape adalah aplikasi web yang dapat diakses di https://bluetape.azurewebsites.net untuk memudahkan berbagai urusan administrasi di FTIS UNPAR (saat ini baru tersedia satu).
+BlueTape adalah aplikasi web yang dapat diakses di https://bluetape.azurewebsites.net untuk memudahkan berbagai urusan administrasi di FTIS UNPAR.
 
 ## Login
 
@@ -17,6 +17,18 @@ Setelah login, Anda akan menemui beberapa menu, tergantung apakah Anda adalah ma
 ### Perubahan Kuliah
 
 Anda dapat menggunakan menu ini untuk mengirimkan permohonan perubahan kuliah. Isilah kode & nama mata kuliah, kelas, jenis perubahan (diganti / tambahan / ruang), dari (hari/jam dan ruang), ke (hari/jam dan tempat), serta keterangan. Jika ada kolom yang belum dapat diisi (misal, dipindah ke ruang mana belum diketahui), kosongkan saja.
+
+## Untuk Dosen Informatika
+
+### Entri Jadwal Dosen
+
+Anda dapat menggunakan menu ini untuk mengisikan jadwal mingguan Anda. Hasilnya dapat diekspor ke XLS, atau dapat dilihat oleh mahasiswa informatika melalui portal BlueTape.
+
+Bagian paling atas adalah formulir untuk menambahkan entri jadwal, di mana Anda bisa mengisikan hari, jam mulai, durasi, label, dan jenisnya. Berikut adalah penjelasan jenis yang dapat dipilih:
+
+* Konsultasi: Waktu yang Anda siapkan untuk konsultasi mahasiswa. Pada tabel akan diberi latar belakang warna kuning.
+* Terjadwal: Kegiatan mingguan lain Anda yang telah terjadwal. Misalnya, rapat jurusan.
+* Kelas: Kelas kuliah maupun praktikum. TODO
 
 ## Untuk Mahasiswa
 
