@@ -67,14 +67,16 @@ Klik tombol "Ekspor ke XLS" untuk membuatkan file XLS untuk jadwal Anda.
 
 ### Cetak Transkrip
 
-Anda dapat menggunakan menu ini untuk mengirimkan permohonan cetak transkrip. Isilah kolom keperluan (untuk apa Anda memohon transkrip ini), pastikan informasi NPM dan Nama sudah benar, dan klik "Kirim Permohonan".
+Anda dapat menggunakan menu ini untuk mengirimkan permohonan cetak transkrip.
+
+Untuk mengirimkan permohonan pencetakan transkrip, Anda dapat mengisikan kolom-kolom pada formulir "Permohonan Baru". Jangan lupa mengisi kolom "Keperluan" karena akan menentukan apakah permohonan Anda disetujui oleh Tata Usaha atau tidak.
 
 Anda hanya dapat mengirimkan permohonan:
 
 * Maksimal 1x dalam satu semester (kecuali jika permohonan ditolak).
 * Jika masih ada permohonan yang belum dijawab
 
-Jika ada kesulitan, silahkan menghubungi staf TU.
+Biasanya, Tata Usaha akan mencetakkan transkrip Anda dalam waktu 1 hari kerja. Jika ada kesulitan, dapat menghubungi petugas Tata Usaha. Setelah permohonan Anda disetujui dan dicetak (atau ditolak), Anda akan mendapatkan notifikasi melalui e-mail.
 
 ## Untuk Mahasiswa Informatika
 
