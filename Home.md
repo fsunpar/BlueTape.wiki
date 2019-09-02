@@ -1,1 +1,1 @@
-Welcome to the BlueTape wiki!
+Welcome to the BlueTape wiki! Most likely you come here to see the [[UserGuide]].
